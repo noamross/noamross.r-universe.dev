@@ -14,5 +14,13 @@
   {
     "package": "airtable2",
     "url": "https://github.com/noamross/airtable2"
+  },
+  {
+    "package": "tarchive",
+    "url": "https://github.com/noamross/tarchive"
+  },
+  {
+    "package": "crew.gha",
+    "url": "https://github.com/noamross/crew.gha"
   }
 ]
